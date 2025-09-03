@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CovertToDecimal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33cad8816c8628d8184f68b8859c540ac71bf7af")]
 [assembly: System.Reflection.AssemblyProductAttribute("CovertToDecimal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CovertToDecimal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

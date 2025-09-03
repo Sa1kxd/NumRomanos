@@ -1,0 +1,15 @@
+C:\Aplicada-1\NumRomanos\CovertToDecimal\bin\Debug\net8.0\CovertToDecimal.exe
+C:\Aplicada-1\NumRomanos\CovertToDecimal\bin\Debug\net8.0\CovertToDecimal.deps.json
+C:\Aplicada-1\NumRomanos\CovertToDecimal\bin\Debug\net8.0\CovertToDecimal.runtimeconfig.json
+C:\Aplicada-1\NumRomanos\CovertToDecimal\bin\Debug\net8.0\CovertToDecimal.dll
+C:\Aplicada-1\NumRomanos\CovertToDecimal\bin\Debug\net8.0\CovertToDecimal.pdb
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.AssemblyInfoInputs.cache
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.AssemblyInfo.cs
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.csproj.CoreCompileInputs.cache
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.sourcelink.json
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.dll
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\refint\CovertToDecimal.dll
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.pdb
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\CovertToDecimal.genruntimeconfig.cache
+C:\Aplicada-1\NumRomanos\CovertToDecimal\obj\Debug\net8.0\ref\CovertToDecimal.dll
